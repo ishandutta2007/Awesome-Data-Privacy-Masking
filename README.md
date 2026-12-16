@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Delphix (by Perforce)](https://delphix.com)**  
-
-  Automated DevOps data virtualization and static data masking platform delivering compliant, referentially intact masked database copies for staging, QA, and AI model training.
-
-
-
-- **[Oracle Data Masking and Subsetting](https://oracle.com)**  
-
-  Enterprise database security pack automating sensitive column discovery, irreversible format-preserving masking, and referentially consistent database subsetting for Oracle and heterogeneous stores.
-
-
-
-- **[Tonic.ai](https://tonic.ai)**  
-
-  Developer-first data de-identification and synthetic data platform generating realistic, referentially intact staging databases and unstructured text redaction (`Tonic Textual`) for testing and LLMs.
-
-
-
-- **[Gretel.ai](https://gretel.ai)**  
-
-  Cloud synthetic data and privacy engineering API enabling teams to transform, anonymize, and synthesize tabular, time-series, and natural-language datasets with differential privacy guarantees.
-
-
-
-- **[Informatica Persistent & Dynamic Data Masking](https://informatica.com)**  
-
-  Enterprise data privacy suite combining automated PII discovery, rule-based persistent masking for non-prod clones, and real-time dynamic masking for production queries.
-
-
-
-- **[Protegrity](https://protegrity.com)**  
-
-  Enterprise data-centric security platform providing vaultless tokenization, format-preserving encryption (FPE), and fine-grained dynamic masking across cloud warehouses and mainframes.
-
-
-
-- **[Imperva Data Security Fabric (Data Masking)](https://imperva.com)**  
-
-  Database activity monitoring and data masking platform discovering sensitive records and obfuscating unauthorized queries across on-premises and cloud databases.
-
-
-
-- **[Skyflow](https://skyflow.com)**  
-
-  Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and masked data views.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and privacy platform (built on Apache Ranger) enforcing unified dynamic column masking, row-level filtering, and encryption across multi-cloud lakes.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-augmented data intelligence platform specializing in automated PII/PHI discovery, classification, data minimization, and privacy compliance workflows.
+| Product | Description | Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Oracle Data Masking and Subsetting](https://oracle.com)** | Enterprise database security pack automating sensitive column discovery, irreversible format-preserving masking, and referentially consistent database subsetting for Oracle and heterogeneous stores. | Starts at $230 per Named User Plus (NUP) or $11,500 per processor (plus 22% annual support); included in select OCI database tiers. | No standalone on-prem free tier; free hands-on evaluation via Oracle LiveLabs workshops and Oracle Cloud Free Tier / Data Safe trial. | ~$67.36B annual revenue (Oracle Corp) |
+| **[Imperva Data Security Fabric (Data Masking)](https://imperva.com)** | Database activity monitoring and data masking platform discovering sensitive records and obfuscating unauthorized queries across on-premises and cloud databases. | Enterprise quote-based (scales by database volume and deployment; ~26% avg negotiated discount off list). | 30-day free trial for select cloud security modules; free standalone Imperva Classifier & Snapshot assessment tools. | ~$26B annual revenue / ~$59B market cap (Thales Group, parent) |
+| **[Informatica Persistent & Dynamic Data Masking](https://informatica.com)** | Enterprise data privacy suite combining automated PII discovery, rule-based persistent masking for non-prod clones, and real-time dynamic masking for production queries. | Consumption-based via IPUs; AWS Marketplace baseline starts at ~$131,760/year (120 IPU/month tier). | 14-day free trial for select IDMC cloud modules; $0 Cloud Data Loader tier for basic ingestion; PoC via sales for masking. | ~$1.64B annual revenue / ~$7.5B–$8B market cap |
+| **[BigID](https://bigid.com)** | AI-augmented data intelligence platform specializing in automated PII/PHI discovery, classification, data minimization, and privacy compliance workflows. | Starts at ~$25,000/year for smaller implementations; $75,000–$100,000+/year for multi-cloud enterprise deployments. | No self-serve free trial; offers customized demos, PoCs, and risk assessments via sales. | $100M+ ARR / $1B+ valuation |
+| **[Delphix (by Perforce)](https://delphix.com)** | Automated DevOps data virtualization and static data masking platform delivering compliant, referentially intact masked database copies for staging, QA, and AI model training. | Custom enterprise quote based on database volume and modules (test data management, masking, virtualization). | No self-serve free trial; offers sales-coordinated PoCs and evaluation environments. | ~$476M acquisition valuation (acquired by Perforce in 2024) |
+| **[Gretel.ai](https://gretel.ai)** | Cloud synthetic data and privacy engineering API enabling teams to transform, anonymize, and synthesize tabular, time-series, and natural-language datasets with differential privacy guarantees. | Free Developer tier; Team tier starts at ~$295/month base + credit-based usage; custom Enterprise plans. | Free-forever Developer tier with up to 2 concurrent jobs and 1-hour runtime limit per job. | $320M–$350M+ valuation (acquired by NVIDIA in 2025) / ~$14M–$15M ARR |
+| **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault API isolating, tokenizing, and governing sensitive PII, PCI, and PHI records with polymorphic encryption and masked data views. | Custom enterprise quote; average contract value (ACV) ~$195,000/year. | No permanent public free tier; offers guided trials/evaluations for engineering teams via sales. | ~$100M–$250M+ valuation / ~$25M+ est. ARR |
+| **[Protegrity](https://protegrity.com)** | Enterprise data-centric security platform providing vaultless tokenization, format-preserving encryption (FPE), and fine-grained dynamic masking across cloud warehouses and mainframes. | Custom enterprise quote based on users, data throughput, regions, and modules. | No traditional self-serve free trial; offers Protegrity AI Developer Edition, API Playgrounds, and sales-led PoCs. | ~$50M–$100M est. annual revenue |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and privacy platform (built on Apache Ranger) enforcing unified dynamic column masking, row-level filtering, and encryption across multi-cloud lakes. | Custom enterprise quote based on data scale and number of integrated cloud services. | Offers a free trial for businesses evaluating cloud data governance and discovery (contact sales for duration/limits). | ~$22M–$38.5M est. annual revenue ($67M+ total funding) |
+| **[Tonic.ai](https://tonic.ai)** | Developer-first data de-identification and synthetic data platform generating realistic, referentially intact staging databases and unstructured text redaction (`Tonic Textual`) for testing and LLMs. | Tonic Fabricate: $0 Free tier, ~$29/month Plus tier; Enterprise Structural/Textual contracts ~$18,000–$180,000+/year. | Free-forever Fabricate tier with ~$10/month in usage credits; guided PoCs for Enterprise Structural. | ~$16M–$18M est. ARR ($45M total funding) |
 
 
 
