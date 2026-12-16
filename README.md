@@ -1,46 +1,40 @@
-# Awesome-Data-Privacy-Masking
+![Awesome Data Privacy & Masking Banner](assets/banner.svg)
 
-## Top Data Privacy & Masking Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Privacy-Masking"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Privacy-Masking?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome Data Privacy & Masking
 
+> **Curated List of Top Data Privacy, Data Masking, PII Redaction, Synthetic Data & Anonymization Tools (SaaS & Open-Source)**  
+> *Focused on Static & Dynamic Data Masking, Database Subsetting, Synthetic Data Generation, Format-Preserving Tokenization & PII Redaction for GDPR, CCPA, HIPAA, PCI-DSS, and AI/LLM Pipelines*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Data Privacy & Masking**. These tools de-identify, redact, tokenize, subset, and synthesize sensitive Personal Identifiable Information (PII), Protected Health Information (PHI), and payment card data (PCI) across production databases, analytical warehouses, AI/LLM pipelines, and non-production QA/staging environments while preserving referential integrity and statistical utility.
 
-*Focused on Static & Dynamic Data Masking, Database Subsetting, Synthetic Data Generation, Format-Preserving Tokenization & PII Redaction*  
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Privacy & Masking**. These tools de-identify, redact, tokenize, subset, and synthesize sensitive Personal Identifiable Information (PII), Protected Health Information (PHI), and payment card data (PCI) across production databases, analytical warehouses, AI/LLM pipelines, and non-production QA/staging environments while preserving referential integrity and statistical utility.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Data Masking Market** is estimated at **$1.3B–$1.54B in 2026** (up from ~$1.1B–$1.35B in 2025), growing at a **10%–15% CAGR** driven by stricter global privacy regulations (GDPR, CCPA, HIPAA, DPDP Act) and AI/LLM data governance demands. The sector exhibits **moderate market concentration**—consolidated at the top enterprise layer by legacy database and cybersecurity giants (Oracle, IBM, Informatica, Thales/Imperva), while increasingly fragmented by agile, cloud-native, and AI-focused innovators (Tonic.ai, Gretel.ai, Skyflow, BigID).
 
-**Examples** include Oracle Data Masking and Subsetting, Delphix (Perforce), Informatica Persistent Data Masking, Tonic.ai, Gretel.ai, Protegrity, Imperva Data Masking, Skyflow, Privacera, and BigID (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for database anonymization & subsetting (`PostgreSQL Anonymizer`, `Greenmask`, `Anonimatron`, `Neosync`), synthetic data generation & differential privacy (`SDV — Synthetic Data Vault`, `ARX Data Anonymization`, `YData Synthetic`, `OpenDP`), real-time PII detection & LLM redaction (`Microsoft Presidio`, `LLM Guard`, `Piicatcher`), and dynamic column masking & tokenization (`Apache Ranger`, `OpenBao`) — ideal for privacy engineers, DBAs, QA platform teams, and AI builders creating sovereign de-identification pipelines.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,124 +49,92 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Privacera](https://privacera.com)** | Enterprise data governance and privacy platform (built on Apache Ranger) enforcing unified dynamic column masking, row-level filtering, and encryption across multi-cloud lakes. | Custom enterprise quote based on data scale and number of integrated cloud services. | Offers a free trial for businesses evaluating cloud data governance and discovery (contact sales for duration/limits). | ~$22M–$38.5M est. annual revenue ($67M+ total funding) |
 | **[Tonic.ai](https://tonic.ai)** | Developer-first data de-identification and synthetic data platform generating realistic, referentially intact staging databases and unstructured text redaction (`Tonic Textual`) for testing and LLMs. | Tonic Fabricate: $0 Free tier, ~$29/month Plus tier; Enterprise Structural/Textual contracts ~$18,000–$180,000+/year. | Free-forever Fabricate tier with ~$10/month in usage credits; guided PoCs for Enterprise Structural. | ~$16M–$18M est. ARR ($45M total funding) |
 
+---
 
+## 💻 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*(Sorted by GitHub star count descending — click any star badge to view stargazers)*
 
-
-
-- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://gitlab.com)**  
-
-  Native PostgreSQL extension offering declarative SQL masking rules (`MASKED WITH`), dynamic masking for restricted roles, static in-place anonymization, and anonymous `pg_dump` exports.
-
-
-
-- **[Greenmask](https://github.com)**  
-
-  Modern open-source PostgreSQL database anonymization, subsetting, and synthetic data replacement utility written in Go with deterministic consistency across foreign keys.
-
-
-
-- **[Neosync](https://github.com)**  
-
-  Open-source developer-first data anonymization and synthetic data orchestration platform (open-source Tonic.ai alternative) for syncing safe, referentially intact data across Postgres, MySQL, and S3.
-
-
-
-- **[Microsoft Presidio](https://github.com)**  
-
-  Leading open-source context-aware PII detection and anonymization SDK identifying, redacting, hashing, or masking sensitive entities across structured tables, free text, and images.
-
-
-
-- **[SDV (Synthetic Data Vault)](https://github.com)**  
-
-  Comprehensive open-source Python ecosystem for generating statistically faithful, privacy-safe synthetic single-table, multi-table relational, and time-series datasets.
-
-
-
-- **[ARX Data Anonymization Tool](https://github.com)**  
-
-  Full-featured open-source software for anonymizing sensitive personal datasets using formal mathematical privacy models including *k*-anonymity, *l*-diversity, *t*-closeness, and differential privacy.
-
-
-
-- **[Apache Ranger](https://github.com)**  
-
-  Industry-standard open-source data security framework providing tag-based access control, row-level filtering, and dynamic column masking (`Redact`, `Hash`, `Partial Mask`) across lakehouses.
-
-
-
-- **[LLM Guard (Protect AI)](https://github.com)**  
-
-  Open-source security toolkit for LLM pipelines featuring real-time PII/secret detection, vault-backed deanonymization, and prompt-injection protection before prompts reach external models.
-
-
-
-- **[Anonimatron](https://github.com)**  
-
-  Cross-platform open-source database anonymizer written in Java supporting deterministic synonym replacement and GDPR-compliant test-data generation across PostgreSQL, MySQL, and Oracle.
-
-
-
-- **[YData Synthetic](https://github.com)**  
-
-  Open-source Python library utilizing generative deep-learning architectures (CTGAN, TimeGAN) to synthesize high-utility tabular and time-series data without exposing real PII.
-
-
-
-- **[OpenBao](https://github.com)** & **[HashiCorp Vault Transit Engine](https://github.com)**  
-
-  Open-source secrets management and encryption-as-a-service engines supporting convergent encryption, key rotation, and cryptographic tokenization for sensitive fields.
-
-
-
-- **[OpenDP](https://github.com)**  
-
-  Open-source suite of vetted differential privacy algorithms built by Harvard researchers for releasing aggregate statistics from sensitive datasets with mathematical privacy guarantees.
-
-
-
-- **[Piicatcher (Tokern)](https://github.com)**  
-
-  Open-source sensitive data discovery scanner inspecting relational databases and cloud warehouses to identify and catalog PII/PHI columns automatically before masking.
-
-
-
-- **[Fides (Ethyca)](https://github.com)**  
-
-  Open-source privacy engineering platform enabling developers to declare privacy taxonomies as code and automate GDPR/CCPA/DPDP Right-to-Erasure, consent, and data masking pipelines.
-
-
-
-- **[Stirling-PDF](https://github.com)**  
-
+- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Self-hosted web application offering automated regex/manual redaction, metadata stripping, and sanitization for sensitive financial, legal, and medical PDF documents.
 
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+  Fast, lightweight SAST tool for scanning git repos, data dumps, and logs to detect and prevent unmasked credentials, secrets, and API tokens from leaking.
 
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+  Open-source secret scanner finding and verifying leaked credentials across repositories, object storage, logs, and data pipelines.
 
-- **[Faker](https://github.com)** & **[Mimesis](https://github.com)**  
+- **[Faker](https://github.com/joke2k/faker)** [![GitHub stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
+  Locale-aware open-source Python synthetic data generator producing realistic fake names, addresses, phone numbers, and tax IDs for custom ETL masking scripts.
 
-  Fast, locale-aware open-source Python synthetic data generators producing realistic fake names, addresses, phone numbers, and tax IDs for custom ETL masking scripts.
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Leading open-source context-aware PII detection and anonymization SDK identifying, redacting, hashing, or masking sensitive entities across structured tables, free text, and images.
 
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  Distributed SQL query engine supporting centralized query-time column masking and row filtering via OPA or Apache Ranger plugins across federated data sources.
 
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Open-source metadata platform propagating PII classification tags across data warehouses to trigger automated downstream masking rules.
 
-- **[Condenser / pg_sample](https://github.com)**  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified metadata, data discovery, and governance platform with automated PII classification and policy-driven masking workflows.
 
-  Lightweight open-source PostgreSQL database subsetting utility extracting small, referentially intact slices of production databases for fast local development and CI testing.
+- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
+  High-performance Python synthetic data generator for producing localized, realistic fake data for testing and database anonymization pipelines.
 
+- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
+  Open-source developer-first data anonymization and synthetic data orchestration platform (open-source Tonic.ai alternative) for syncing safe, referentially intact data across Postgres, MySQL, and S3.
 
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Open-source secrets management and encryption-as-a-service engine supporting convergent encryption, key rotation, and cryptographic tokenization for sensitive fields.
 
-### Additional Strong Open-Source Options
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+  Open-source security toolkit for LLM pipelines featuring real-time PII/secret detection, vault-backed deanonymization, and prompt-injection protection before prompts reach external models.
 
+- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
+  Comprehensive open-source Python ecosystem for generating statistically faithful, privacy-safe synthetic single-table, multi-table relational, and time-series datasets.
 
+- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
+  Modern open-source PostgreSQL database anonymization, subsetting, and synthetic data replacement utility written in Go with deterministic consistency across foreign keys.
 
-- **[Trino](https://github.com)** with OPA or Apache Ranger plugins for centralized SQL query-time column masking and row filtering across federated data sources.
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Industry-standard open-source data security framework providing tag-based access control, row-level filtering, and dynamic column masking (`Redact`, `Hash`, `Partial Mask`) across lakehouses.
 
-- **[DataHub](https://github.com)** and **[OpenMetadata](https://github.com)** for propagating PII classification tags that trigger automated downstream masking rules.
+- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
+  Open-source Python library utilizing generative deep-learning architectures (CTGAN, TimeGAN) to synthesize high-utility tabular and time-series data without exposing real PII.
 
-- **[pgcrypto (PostgreSQL)](https://github.com)** for native database-level symmetric/asymmetric encryption, keyed HMAC hashing, and cryptographic digests.
+- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+  Open-source privacy engineering platform enabling developers to declare privacy taxonomies as code and automate GDPR/CCPA/DPDP Right-to-Erasure, consent, and data masking pipelines.
 
-- **[Gitleaks](https://github.com)** and **[TruffleHog](https://github.com)** for scanning data dumps, logs, and notebooks to ensure zero unmasked credentials or API tokens leak.
+- **[OpenDP](https://github.com/opendp/opendp)** [![GitHub stars](https://img.shields.io/github/stars/opendp/opendp?style=social&color=white)](https://github.com/opendp/opendp/stargazers)  
+  Open-source suite of vetted differential privacy algorithms built by Harvard researchers for releasing aggregate statistics from sensitive datasets with mathematical privacy guarantees.
 
-- Many community **dbt PII Tagging & Dynamic Masking Macros** automatically applying column-level masking policies across Snowflake, BigQuery, Databricks, and PostgreSQL views.
+- **[ARX Data Anonymization Tool](https://github.com/arx-deidentifier/arx)** [![GitHub stars](https://img.shields.io/github/stars/arx-deidentifier/arx?style=social&color=white)](https://github.com/arx-deidentifier/arx/stargazers)  
+  Full-featured open-source software for anonymizing sensitive personal datasets using formal mathematical privacy models including *k*-anonymity, *l*-diversity, *t*-closeness, and differential privacy.
+
+- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://github.com/neondatabase/postgresql_anonymizer)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/postgresql_anonymizer?style=social&color=white)](https://github.com/neondatabase/postgresql_anonymizer/stargazers)  
+  Native PostgreSQL extension offering declarative SQL masking rules (`MASKED WITH`), dynamic masking for restricted roles, static in-place anonymization, and anonymous `pg_dump` exports.
+
+- **[Piicatcher (Tokern)](https://github.com/tokern/piicatcher)** [![GitHub stars](https://img.shields.io/github/stars/tokern/piicatcher?style=social&color=white)](https://github.com/tokern/piicatcher/stargazers)  
+  Open-source sensitive data discovery scanner inspecting relational databases and cloud warehouses to identify and catalog PII/PHI columns automatically before masking.
+
+- **[Anonimatron](https://github.com/realrolfje/anonimatron)** [![GitHub stars](https://img.shields.io/github/stars/realrolfje/anonimatron?style=social&color=white)](https://github.com/realrolfje/anonimatron/stargazers)  
+  Cross-platform open-source database anonymizer written in Java supporting deterministic synonym replacement and GDPR-compliant test-data generation across PostgreSQL, MySQL, and Oracle.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Privacy-Masking&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Privacy-Masking&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Data Privacy & Masking**! 🙏
+
+If you find this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it and contribute new tools or updates via Pull Request
+- 📢 **Share** it with your privacy engineering, security, and data teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance!
