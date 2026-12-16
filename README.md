@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Data-Privacy-Masking"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Privacy-Masking?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Privacy-Masking"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Privacy-Masking?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -53,72 +53,72 @@ The global **Data Masking Market** is estimated at **$1.3B–$1.54B in 2026** (u
 
 ## 💻 Open-Source GitHub Projects
 
-*(Sorted by GitHub star count descending — click any star badge to view stargazers)*
+*(Sorted by GitHub Stars_Count descending — click any Stars_Badge to view stargazers)*
 
-- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Self-hosted web application offering automated regex/manual redaction, metadata stripping, and sanitization for sensitive financial, legal, and medical PDF documents.
 
-- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub_Stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
   Fast, lightweight SAST tool for scanning git repos, data dumps, and logs to detect and prevent unmasked credentials, secrets, and API tokens from leaking.
 
-- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub_Stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
   Open-source secret scanner finding and verifying leaked credentials across repositories, object storage, logs, and data pipelines.
 
-- **[Faker](https://github.com/joke2k/faker)** [![GitHub stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
+- **[Faker](https://github.com/joke2k/faker)** [![GitHub_Stars](https://img.shields.io/github/stars/joke2k/faker?style=social&color=white)](https://github.com/joke2k/faker/stargazers)  
   Locale-aware open-source Python synthetic data generator producing realistic fake names, addresses, phone numbers, and tax IDs for custom ETL masking scripts.
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Leading open-source context-aware PII detection and anonymization SDK identifying, redacting, hashing, or masking sensitive entities across structured tables, free text, and images.
 
-- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Distributed SQL query engine supporting centralized query-time column masking and row filtering via OPA or Apache Ranger plugins across federated data sources.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Open-source metadata platform propagating PII classification tags across data warehouses to trigger automated downstream masking rules.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified metadata, data discovery, and governance platform with automated PII classification and policy-driven masking workflows.
 
-- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
+- **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub_Stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
   High-performance Python synthetic data generator for producing localized, realistic fake data for testing and database anonymization pipelines.
 
-- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
+- **[Neosync](https://github.com/nucleuscloud/neosync)** [![GitHub_Stars](https://img.shields.io/github/stars/nucleuscloud/neosync?style=social&color=white)](https://github.com/nucleuscloud/neosync/stargazers)  
   Open-source developer-first data anonymization and synthetic data orchestration platform (open-source Tonic.ai alternative) for syncing safe, referentially intact data across Postgres, MySQL, and S3.
 
-- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Open-source secrets management and encryption-as-a-service engine supporting convergent encryption, key rotation, and cryptographic tokenization for sensitive fields.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Open-source security toolkit for LLM pipelines featuring real-time PII/secret detection, vault-backed deanonymization, and prompt-injection protection before prompts reach external models.
 
-- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
+- **[SDV (Synthetic Data Vault)](https://github.com/sdv-dev/SDV)** [![GitHub_Stars](https://img.shields.io/github/stars/sdv-dev/SDV?style=social&color=white)](https://github.com/sdv-dev/SDV/stargazers)  
   Comprehensive open-source Python ecosystem for generating statistically faithful, privacy-safe synthetic single-table, multi-table relational, and time-series datasets.
 
-- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
+- **[Greenmask](https://github.com/GreenmaskIO/greenmask)** [![GitHub_Stars](https://img.shields.io/github/stars/GreenmaskIO/greenmask?style=social&color=white)](https://github.com/GreenmaskIO/greenmask/stargazers)  
   Modern open-source PostgreSQL database anonymization, subsetting, and synthetic data replacement utility written in Go with deterministic consistency across foreign keys.
 
-- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   Industry-standard open-source data security framework providing tag-based access control, row-level filtering, and dynamic column masking (`Redact`, `Hash`, `Partial Mask`) across lakehouses.
 
-- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
+- **[YData Synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub_Stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
   Open-source Python library utilizing generative deep-learning architectures (CTGAN, TimeGAN) to synthesize high-utility tabular and time-series data without exposing real PII.
 
-- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub_Stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
   Open-source privacy engineering platform enabling developers to declare privacy taxonomies as code and automate GDPR/CCPA/DPDP Right-to-Erasure, consent, and data masking pipelines.
 
-- **[OpenDP](https://github.com/opendp/opendp)** [![GitHub stars](https://img.shields.io/github/stars/opendp/opendp?style=social&color=white)](https://github.com/opendp/opendp/stargazers)  
+- **[OpenDP](https://github.com/opendp/opendp)** [![GitHub_Stars](https://img.shields.io/github/stars/opendp/opendp?style=social&color=white)](https://github.com/opendp/opendp/stargazers)  
   Open-source suite of vetted differential privacy algorithms built by Harvard researchers for releasing aggregate statistics from sensitive datasets with mathematical privacy guarantees.
 
-- **[ARX Data Anonymization Tool](https://github.com/arx-deidentifier/arx)** [![GitHub stars](https://img.shields.io/github/stars/arx-deidentifier/arx?style=social&color=white)](https://github.com/arx-deidentifier/arx/stargazers)  
+- **[ARX Data Anonymization Tool](https://github.com/arx-deidentifier/arx)** [![GitHub_Stars](https://img.shields.io/github/stars/arx-deidentifier/arx?style=social&color=white)](https://github.com/arx-deidentifier/arx/stargazers)  
   Full-featured open-source software for anonymizing sensitive personal datasets using formal mathematical privacy models including *k*-anonymity, *l*-diversity, *t*-closeness, and differential privacy.
 
-- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://github.com/neondatabase/postgresql_anonymizer)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/postgresql_anonymizer?style=social&color=white)](https://github.com/neondatabase/postgresql_anonymizer/stargazers)  
+- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://github.com/neondatabase/postgresql_anonymizer)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/postgresql_anonymizer?style=social&color=white)](https://github.com/neondatabase/postgresql_anonymizer/stargazers)  
   Native PostgreSQL extension offering declarative SQL masking rules (`MASKED WITH`), dynamic masking for restricted roles, static in-place anonymization, and anonymous `pg_dump` exports.
 
-- **[Piicatcher (Tokern)](https://github.com/tokern/piicatcher)** [![GitHub stars](https://img.shields.io/github/stars/tokern/piicatcher?style=social&color=white)](https://github.com/tokern/piicatcher/stargazers)  
+- **[Piicatcher (Tokern)](https://github.com/tokern/piicatcher)** [![GitHub_Stars](https://img.shields.io/github/stars/tokern/piicatcher?style=social&color=white)](https://github.com/tokern/piicatcher/stargazers)  
   Open-source sensitive data discovery scanner inspecting relational databases and cloud warehouses to identify and catalog PII/PHI columns automatically before masking.
 
-- **[Anonimatron](https://github.com/realrolfje/anonimatron)** [![GitHub stars](https://img.shields.io/github/stars/realrolfje/anonimatron?style=social&color=white)](https://github.com/realrolfje/anonimatron/stargazers)  
+- **[Anonimatron](https://github.com/realrolfje/anonimatron)** [![GitHub_Stars](https://img.shields.io/github/stars/realrolfje/anonimatron?style=social&color=white)](https://github.com/realrolfje/anonimatron/stargazers)  
   Cross-platform open-source database anonymizer written in Java supporting deterministic synonym replacement and GDPR-compliant test-data generation across PostgreSQL, MySQL, and Oracle.
 
 ---
